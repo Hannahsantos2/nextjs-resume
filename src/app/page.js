@@ -5,7 +5,7 @@ export default function Home() {
         <header className="border-b border-gray-300 pb-6 mb-6">
           <h1 className="text-4xl font-bold">Hannah Santos</h1>
           <p className="text-sm text-gray-600 mt-2">
-            Tampa, FL | hannahsantos2@gmail.com | 720-829-5072
+            Tampa, FL | https://www.linkedin.com/in/hannahsantos2/ | https://github.com/hannahsantos2
           </p>
           <p className="mt-4 text-gray-700">
             Business Analytics and Information Systems student at the University
@@ -66,18 +66,36 @@ export default function Home() {
           </ul>
         </section>
 
-        <section className="border-t border-gray-300 pt-6 mb-6">
-          <h2 className="text-xl font-semibold uppercase tracking-wide mb-3">
-            Projects
-          </h2>
-          <p className="font-semibold">
-            Business Application Development Projects
-          </p>
-          <p className="text-gray-700">
-            Built beginner JavaScript projects using arrays, objects, functions,
-            classes, DOM events, and API fetch requests.
-          </p>
-        </section>
+<section className="border-t border-gray-300 pt-6 mb-6">
+  <h2 className="text-xl font-semibold uppercase tracking-wide mb-3">
+    Projects
+  </h2>
+
+  <div className="mb-4">
+    <h3 className="font-semibold">Studio Tasks</h3>
+    <p className="text-gray-700">
+      Built a task management application with Next.js and React. Users can
+      add, edit, complete, delete, and filter tasks. Tasks are saved using
+      localStorage.
+    </p>
+  </div>
+
+  <div className="mb-4">
+    <h3 className="font-semibold">Product Dashboard</h3>
+    <p className="text-gray-700">
+      Built a JavaScript dashboard that retrieves and displays product data
+      from an external API.
+    </p>
+  </div>
+
+  <div>
+    <h3 className="font-semibold">Santos Strategy Studio</h3>
+    <p className="text-gray-700">
+      Built a responsive small-business website using HTML, CSS, and
+      JavaScript.
+    </p>
+  </div>
+</section>
 
         <footer className="border-t border-gray-300 pt-6 text-sm text-gray-500">
           <p>Created with Next.js and Tailwind CSS.</p>
