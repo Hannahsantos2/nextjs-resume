@@ -1,36 +1,102 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Hannah Santos Resume Website
 
-## Getting Started
+## About
 
-First, run the development server:
+I built this resume website as part of my Business Application Development course to practice using Next.js, React, and Tailwind CSS.
+
+The website presents my education, work experience, technical skills, and class projects in an online resume format. Building this project helped me become more comfortable working with a modern web framework while creating a professional webpage.
+
+---
+
+## Preview
+
+<img width="529" height="851" alt="image" src="https://github.com/user-attachments/assets/bb15992a-4581-4043-9688-af8ce0c40c58" />
+
+
+
+---
+
+## Features
+
+- Professional summary
+- Education section
+- Work experience
+- Technical and business skills
+- Featured class projects
+- Responsive resume layout
+- Clean and simple design
+
+---
+
+## Technologies Used
+
+- Next.js
+- React
+- JavaScript
+- Tailwind CSS
+- Git
+- GitHub
+
+---
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open a terminal inside the project folder.
+4. Install the project dependencies:
+
+```bash
+npm install
+```
+
+5. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+6. Open your browser and go to:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## What I Learned
 
-To learn more about Next.js, take a look at the following resources:
+This project helped me become more comfortable working with Next.js and React. I practiced organizing a webpage into different sections, using Tailwind CSS to create a clean layout, and building a simple website that presents professional information.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+I also learned more about how a Next.js project is organized and how to run and test the application locally using Visual Studio Code.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Future Improvements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If I continue working on this project, I'd like to:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Add a downloadable PDF version of my resume
+- Add direct links to my featured projects
+- Include a project preview image
+- Add a contact section
+- Continue improving the design as I build more projects
+- Deploy the website using Vercel
+
+---
+
+## AI Usage
+
+AI was used as a learning and debugging tool throughout this project.
+
+I used AI to help me better understand Next.js concepts, troubleshoot errors, review my code, and improve the project documentation. I reviewed the suggestions before using them and made sure I understood how the final project worked.
+
+---
+
+## Author
+
+**Hannah Santos**
+
+Business Analytics & Information Systems Student
+
+University of South Florida- Summer 2026
